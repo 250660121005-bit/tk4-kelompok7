@@ -1,0 +1,8 @@
+# /etc/logrotate.d/sensor-log
+/mnt/sensor_ext4/sensor_log.csv {
+    size 1k
+    rotate 3
+    compress
+    copytruncate
+    notifempty
+}

@@ -1,0 +1,6 @@
+# /etc/fstab (usulan, belum diuji pada kartu SD fisik)
+LABEL=BOOT    /boot/firmware  vfat   defaults,ro                 0  2
+LABEL=rootfs  /               ext4   defaults,ro,noatime         0  1
+LABEL=DATA    /data           ext4   defaults,noatime,commit=60  0  2
+tmpfs         /tmp            tmpfs  defaults,noatime,size=64m   0  0
+tmpfs         /var/log        tmpfs  defaults,noatime,size=32m   0  0
